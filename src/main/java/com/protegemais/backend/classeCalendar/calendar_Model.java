@@ -10,7 +10,7 @@ import jakarta.persistence.Table;
 
 @Entity
 @Table(name = "calendar")
-class calendar_Model {
+public class calendar_Model {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
